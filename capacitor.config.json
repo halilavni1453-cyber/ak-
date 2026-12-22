@@ -1,0 +1,6 @@
+{
+  "appId": "com.akis.haber",
+  "appName": "Akış",
+  "webDir": "dist",
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
